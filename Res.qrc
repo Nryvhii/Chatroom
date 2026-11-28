@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="1">R-C (1).jpg</file>
+        <file alias="2">2.png</file>
+    </qresource>
+</RCC>
