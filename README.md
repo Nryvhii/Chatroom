@@ -1,1 +1,1 @@
-“当高频发送文件与文本消息时，由于 TCP 流式传输特性，会引发粘包导致文件接收状态机异常。未来计划重构为基于 QDataStream 的二进制协议。”<img width="1919" height="939" alt="image" src="https://github.com/user-attachments/assets/fd8d6d55-36c8-456d-b359-f8f4e4c8b6a4" />
+“当高频发送文件与文本消息时，由于 TCP 流式传输特性，会引发粘包导致文件接收状态机异常。未来计划重构为基于 QDataStream 的二进制协议。”
